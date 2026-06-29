@@ -1,4 +1,4 @@
 Git-course
 
 
-ESSE é um repositório teste
+ESSE é um repositório teste para git
